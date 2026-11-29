@@ -2,11 +2,13 @@ import { BrowserRouter, Link, Route, Routes } from 'react-router-dom'
 import Home from './components/Home.jsx'
 import Projects from './components/Projects.jsx'
 import Employee from './components/Employee.jsx'
+import SystemBanner from './components/SystemBanner.jsx'
 import './App.css'
 
 function App() {
   return (
     <BrowserRouter>
+      <SystemBanner />
       <nav aria-label="Main navigation">
         <Link to="/">Home</Link>
         {' | '}

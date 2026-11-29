@@ -6,6 +6,7 @@ import SystemBanner from './components/SystemBanner.jsx'
 import LandingPage from './components/LandingPage.jsx'
 import LoginPage from './components/LoginPage.jsx'
 import RegisterPage from './components/RegisterPage.jsx'
+import CreateTask from './components/CreateTask.jsx'
 import './App.css'
 
 function App() {
@@ -24,6 +25,8 @@ function App() {
         <Link to="/login">Login</Link>
         {' | '}
         <Link to="/register">Register</Link>
+        {' | '}
+        <Link to="/create-task">Create Task</Link>
       </nav>
       <Routes>
         <Route path="/" element={<Home />} />
@@ -32,6 +35,7 @@ function App() {
         <Route path="/landing" element={<LandingPage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
+        <Route path="/create-task" element={<CreateTask />} />
       </Routes>
     </BrowserRouter>
   )

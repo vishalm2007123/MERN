@@ -3,6 +3,9 @@ import Home from './components/Home.jsx'
 import Projects from './components/Projects.jsx'
 import Employee from './components/Employee.jsx'
 import SystemBanner from './components/SystemBanner.jsx'
+import LandingPage from './components/LandingPage.jsx'
+import LoginPage from './components/LoginPage.jsx'
+import RegisterPage from './components/RegisterPage.jsx'
 import './App.css'
 
 function App() {
@@ -15,11 +18,20 @@ function App() {
         <Link to="/projects">Projects</Link>
         {' | '}
         <Link to="/employees">Employees</Link>
+        {' | '}
+        <Link to="/landing">Landing</Link>
+        {' | '}
+        <Link to="/login">Login</Link>
+        {' | '}
+        <Link to="/register">Register</Link>
       </nav>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/employees" element={<Employee />} />
+        <Route path="/landing" element={<LandingPage />} />
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/register" element={<RegisterPage />} />
       </Routes>
     </BrowserRouter>
   )

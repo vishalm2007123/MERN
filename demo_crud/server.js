@@ -1,10 +1,13 @@
 const express = require("express");
 const app = express();
+const connectDb = require("./config/dbConfig");
 const employeeRoutes=require("./routes/employeeRoutes");
 const port= process.env.PORT || 5656;
 
 app.use("/api/employees",employeeRoutes);
 
-app.listen(port,() => {
-    console.log(`Server is running on http://localhost:${port}`);
-})
+connectDb().then(() => {
+    app.listen(port,() => {
+        console.log(`Server is running on http://localhost:${port}`);
+    });
+});

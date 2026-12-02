@@ -4,6 +4,7 @@ const connectDb = require("./config/dbConfig");
 const employeeRoutes=require("./routes/employeeRoutes");
 const port= process.env.PORT || 5656;
 
+app.use(express.json());
 app.use("/api/employees",employeeRoutes);
 
 connectDb().then(() => {

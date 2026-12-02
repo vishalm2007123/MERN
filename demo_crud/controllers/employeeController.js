@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 const Employee = require('../model/employee');
 
 function getEmployeeFields(body) {
-  const { name, email } = body ?? {};
+  const { name, email, phone } = body ?? {};
 
   if (
     typeof name !== 'string' ||
@@ -13,7 +13,12 @@ function getEmployeeFields(body) {
     return null;
   }
 
-  return { name: name.trim(), email: email.trim().toLowerCase() };
+  const fields = { name: name.trim(), email: email.trim().toLowerCase() };
+  if (typeof phone === 'string' && phone.trim()) {
+    fields.phone = phone.trim();
+  }
+
+  return fields;
 }
 
 function sendServerError(res, error) {

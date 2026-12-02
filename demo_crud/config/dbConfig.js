@@ -4,7 +4,7 @@ const mongoose = require('mongoose');
 const connectDb = async () => {
     try {
         await mongoose.connect(
-           "mongodb+srv://vishaltharun2011_db_user:q14UBQaMMjET6TKS@cluster0.pcfl1ry.mongodb.net"
+           "mongodb://127.0.0.1:27017/pulseworks_ai"
         );
         console.log(
             `MongoDB Connected: ${mongoose.connection.name}`

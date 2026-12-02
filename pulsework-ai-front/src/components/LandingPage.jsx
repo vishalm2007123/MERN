@@ -4,19 +4,6 @@ import { Button } from '@/components/ui/button'
 function LandingPage() {
   return (
     <div className="min-h-screen bg-white">
-
-      <nav className="flex items-center justify-between px-8 py-4 border-b border-gray-200">
-        <span className="text-xl font-bold text-purple-600">PulseWorks-AI</span>
-        <div className="flex gap-4">
-          <Link to="/login">
-            <Button variant="outline">Login</Button>
-          </Link>
-          <Link to="/register">
-            <Button>Register</Button>
-          </Link>
-        </div>
-      </nav>
-
       <section className="text-center py-24 px-8">
         <h1 className="text-5xl font-bold text-gray-900 mb-4">Welcome to PulseWorks-AI</h1>
         <p className="text-lg text-gray-500 mb-8">Manage your work smarter with AI-powered tools.</p>

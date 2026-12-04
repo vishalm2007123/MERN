@@ -11,6 +11,9 @@ const port = process.env.PORT || 5656;
 
 app.use(corsConfig);
 app.use(express.json());
+app.get("/api/health", (_req, res) => {
+  res.status(200).json({ ok: true, service: "demo_crud" });
+});
 app.use("/api/employees", employeeRoutes);
 app.use("/api/tasks", taskRoutes);
 app.use("/api/upload", uploadRoutes);

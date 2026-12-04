@@ -8,6 +8,7 @@ import Dashboard from './components/Dashboard.jsx'
 import CreateTask from './components/CreateTask.jsx'
 import Projects from './components/Projects.jsx'
 import Employee from './components/Employee.jsx'
+import FileUpload from './components/FileUpload.jsx'
 import './App.css'
 
 function App() {
@@ -26,6 +27,7 @@ function App() {
             <Route path="/create-task" element={<CreateTask />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/employees" element={<Employee />} />
+            <Route path="/upload" element={<FileUpload />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>

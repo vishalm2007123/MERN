@@ -17,6 +17,7 @@ function Navbar() {
         <NavLink to="/create-task" className={linkClass}>Create Task</NavLink>
         <NavLink to="/projects" className={linkClass}>Projects</NavLink>
         <NavLink to="/employees" className={linkClass}>Employees</NavLink>
+        <NavLink to="/upload" className={linkClass}>Uploads</NavLink>
         <NavLink to="/login" className={linkClass}>Login</NavLink>
         <NavLink to="/register" className={linkClass}>Register</NavLink>
       </div>
